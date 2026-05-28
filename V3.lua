@@ -30,7 +30,7 @@ end
 setupAntiAFK()
 
 -- Create Main Window
-local window = library:AddWindow("BestHub|Muscle Legends V2.1 Op Script", {
+local window = library:AddWindow("BestHub|Muscle Legends V3 Op Script", {
     main_color = Color3.fromRGB(10, 10, 10),
     min_size = Vector2.new(800, 900),
     can_resize = true,
